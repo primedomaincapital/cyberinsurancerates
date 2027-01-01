@@ -9,3 +9,4 @@ Photos:
 
 Video:
 - video/hero.mp4: https://www.pexels.com/video/a-group-of-people-in-a-meeting-7692854/ — business team reviewing documents around a conference table (Pexels License, free commercial use). Frame-inspected and verified: real professionals in a real meeting, not CGI. H.264 1280x720, faststart enabled, <8MB.
+- photo1.jpg — Pexels photo 5380594 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
